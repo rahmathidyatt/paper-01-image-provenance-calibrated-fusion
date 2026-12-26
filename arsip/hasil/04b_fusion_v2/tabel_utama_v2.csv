@@ -1,0 +1,89 @@
+far_target,watermark,metode,TAR,MisID,FAR
+0.01,TrustMark,WM saja,8.35,0.0,0.0
+0.01,TrustMark,DINOv2 saja,33.53,0.06,0.35
+0.01,TrustMark,CLIP saja,37.12,0.0,2.59
+0.01,TrustMark,pHash saja,80.65,0.18,0.35
+0.01,TrustMark,WM ATAU pHash,83.47,0.18,0.35
+0.01,TrustMark,Fusion v1 (ambang lama),75.35,3.24,1.41
+0.01,TrustMark,Fusion v1 (ambang baru),76.0,5.29,0.94
+0.01,TrustMark,Calibrated Fusion v2,90.53,0.12,0.94
+0.01,TrustMark,v2 tanpa watermark,90.0,0.18,1.06
+0.01,TrustMark,v2 tanpa pHash,87.41,0.18,0.82
+0.01,TrustMark,v2 tanpa DINOv2 & CLIP,88.47,0.12,0.35
+0.01,DwtDctSvd,WM saja,27.12,0.0,0.0
+0.01,DwtDctSvd,DINOv2 saja,33.94,0.06,0.24
+0.01,DwtDctSvd,CLIP saja,34.76,0.0,2.24
+0.01,DwtDctSvd,pHash saja,81.0,0.12,0.12
+0.01,DwtDctSvd,WM ATAU pHash,95.59,0.06,0.12
+0.01,DwtDctSvd,Fusion v1 (ambang lama),85.24,2.29,1.41
+0.01,DwtDctSvd,Fusion v1 (ambang baru),85.29,3.18,0.47
+0.01,DwtDctSvd,Calibrated Fusion v2,98.0,0.12,1.18
+0.01,DwtDctSvd,v2 tanpa watermark,96.71,0.06,1.53
+0.01,DwtDctSvd,v2 tanpa pHash,95.06,0.12,1.41
+0.01,DwtDctSvd,v2 tanpa DINOv2 & CLIP,96.18,0.06,0.35
+0.01,RivaGAN,WM saja,25.0,0.0,0.0
+0.01,RivaGAN,DINOv2 saja,33.35,0.0,0.0
+0.01,RivaGAN,CLIP saja,34.35,0.0,2.35
+0.01,RivaGAN,pHash saja,80.94,0.12,0.24
+0.01,RivaGAN,WM ATAU pHash,94.53,0.06,0.24
+0.01,RivaGAN,Fusion v1 (ambang lama),84.71,2.41,1.29
+0.01,RivaGAN,Fusion v1 (ambang baru),85.82,3.76,0.82
+0.01,RivaGAN,Calibrated Fusion v2,97.47,0.0,0.59
+0.01,RivaGAN,v2 tanpa watermark,95.82,0.0,1.29
+0.01,RivaGAN,v2 tanpa pHash,94.53,0.06,1.06
+0.01,RivaGAN,v2 tanpa DINOv2 & CLIP,95.76,0.06,0.47
+0.01,WAM,WM saja,29.53,0.0,0.0
+0.01,WAM,DINOv2 saja,31.41,0.0,0.24
+0.01,WAM,CLIP saja,33.41,0.0,2.35
+0.01,WAM,pHash saja,80.47,0.18,0.12
+0.01,WAM,WM ATAU pHash,96.76,0.18,0.12
+0.01,WAM,Fusion v1 (ambang lama),85.47,3.06,1.18
+0.01,WAM,Fusion v1 (ambang baru),86.82,5.47,0.94
+0.01,WAM,Calibrated Fusion v2,98.59,0.18,0.59
+0.01,WAM,v2 tanpa watermark,96.65,0.12,0.94
+0.01,WAM,v2 tanpa pHash,95.82,0.12,0.94
+0.01,WAM,v2 tanpa DINOv2 & CLIP,96.94,0.24,0.35
+0.05,TrustMark,WM saja,8.35,0.0,0.0
+0.05,TrustMark,DINOv2 saja,42.41,0.53,2.47
+0.05,TrustMark,CLIP saja,51.88,0.41,4.12
+0.05,TrustMark,pHash saja,85.88,0.59,2.35
+0.05,TrustMark,WM ATAU pHash,88.06,0.59,2.35
+0.05,TrustMark,Fusion v1 (ambang lama),77.53,8.41,4.12
+0.05,TrustMark,Fusion v1 (ambang baru),77.94,10.76,3.53
+0.05,TrustMark,Calibrated Fusion v2,90.76,0.29,2.94
+0.05,TrustMark,v2 tanpa watermark,90.59,0.53,3.18
+0.05,TrustMark,v2 tanpa pHash,89.88,0.53,4.12
+0.05,TrustMark,v2 tanpa DINOv2 & CLIP,90.12,0.59,2.47
+0.05,DwtDctSvd,WM saja,27.12,0.0,0.0
+0.05,DwtDctSvd,DINOv2 saja,43.76,0.53,3.06
+0.05,DwtDctSvd,CLIP saja,49.94,0.47,4.59
+0.05,DwtDctSvd,pHash saja,85.76,0.47,2.82
+0.05,DwtDctSvd,WM ATAU pHash,97.06,0.12,2.82
+0.05,DwtDctSvd,Fusion v1 (ambang lama),87.53,7.06,6.59
+0.05,DwtDctSvd,Fusion v1 (ambang baru),87.41,7.76,4.0
+0.05,DwtDctSvd,Calibrated Fusion v2,98.18,0.24,4.47
+0.05,DwtDctSvd,v2 tanpa watermark,97.71,0.18,4.0
+0.05,DwtDctSvd,v2 tanpa pHash,96.88,0.18,4.71
+0.05,DwtDctSvd,v2 tanpa DINOv2 & CLIP,97.18,0.24,3.41
+0.05,RivaGAN,WM saja,25.0,0.0,0.0
+0.05,RivaGAN,DINOv2 saja,43.0,0.53,2.71
+0.05,RivaGAN,CLIP saja,48.24,0.59,3.65
+0.05,RivaGAN,pHash saja,85.76,0.59,2.59
+0.05,RivaGAN,WM ATAU pHash,96.65,0.24,2.59
+0.05,RivaGAN,Fusion v1 (ambang lama),86.88,6.53,5.29
+0.05,RivaGAN,Fusion v1 (ambang baru),87.29,7.71,5.29
+0.05,RivaGAN,Calibrated Fusion v2,97.65,0.06,4.12
+0.05,RivaGAN,v2 tanpa watermark,97.06,0.12,3.65
+0.05,RivaGAN,v2 tanpa pHash,96.47,0.24,4.0
+0.05,RivaGAN,v2 tanpa DINOv2 & CLIP,97.0,0.18,2.94
+0.05,WAM,WM saja,29.53,0.0,0.0
+0.05,WAM,DINOv2 saja,42.47,0.59,2.71
+0.05,WAM,CLIP saja,48.82,0.65,4.71
+0.05,WAM,pHash saja,85.06,0.65,2.94
+0.05,WAM,WM ATAU pHash,97.71,0.41,2.94
+0.05,WAM,Fusion v1 (ambang lama),87.71,7.65,4.94
+0.05,WAM,Fusion v1 (ambang baru),87.82,8.76,4.12
+0.05,WAM,Calibrated Fusion v2,98.71,0.24,3.53
+0.05,WAM,v2 tanpa watermark,98.12,0.12,4.35
+0.05,WAM,v2 tanpa pHash,97.65,0.12,3.65
+0.05,WAM,v2 tanpa DINOv2 & CLIP,97.76,0.47,2.94

@@ -1,0 +1,34 @@
+{
+ "pengaturan": {
+  "tujuan": "data uji baru untuk Calibrated Fusion v2 yang sudah dibekukan (notebook 06b)",
+  "seed_urutan": 20261220,
+  "seed_status": 20261220,
+  "n_sumber_baru": 150,
+  "n_terdaftar": 50,
+  "n_tidak_terdaftar": 100,
+  "aturan_seleksi": {
+   "lisensi_coco_diizinkan": [
+    "Attribution License",
+    "No known copyright restrictions",
+    "United States Government Work"
+   ],
+   "sisi_pendek_min_px": 400,
+   "luas_objek_utama_min": 0.05,
+   "luas_objek_utama_maks": 0.4,
+   "dominansi_maks": 0.5,
+   "kategori_dikecualikan": [
+    "person"
+   ],
+   "aturan_orang": "Gambar dikecualikan jika memuat anotasi 'person' apa pun (crowd maupun bukan).",
+   "aturan_tanpa_anotasi": "Gambar tanpa anotasi dikecualikan.",
+   "aturan_urutan_sumber": "Round-robin per kategori: urutan kategori dan kandidat diacak dengan seed; satu foto per kategori per putaran."
+  },
+  "seed_notebook_01": 20261207,
+  "dikecualikan": "300 foto sumber, 1,000 distraktor COCO, dan 80 distraktor Wikimedia notebook 01 (coco_image_id dan SHA-256)",
+  "hampir_duplikat": "pHash 64 bit (ukuran kerja 512 px, Lanczos) dengan jarak Hamming <= 8 terhadap galeri notebook 04 (300 sumber + 1,080 distraktor) atau terhadap foto baru yang sudah terpilih -> dilewati dan dicatat",
+  "aturan_gagal_unduh": "Jika satu foto gagal diunduh atau rusak, dilewati dan diganti kandidat berikutnya pada urutan yang sama; dicatat.",
+  "status": "150 foto diacak dengan seed_status; 50 pertama = terdaftar, 100 sisanya = tidak terdaftar",
+  "kode_foto": "N001..N150 sesuai urutan pengambilan"
+ },
+ "dibuat": "2026-12-20 14:05"
+}

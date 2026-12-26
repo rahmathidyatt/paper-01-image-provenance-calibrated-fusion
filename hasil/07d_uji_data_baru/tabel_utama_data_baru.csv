@@ -1,0 +1,89 @@
+far_target,watermark,metode,TAR,MisID,FAR
+0.01,TrustMark,WM saja,8.12,0.0,0.0
+0.01,TrustMark,DINOv2 saja,45.65,0.0,1.35
+0.01,TrustMark,CLIP saja,40.47,0.0,1.0
+0.01,TrustMark,pHash saja,82.0,0.0,0.24
+0.01,TrustMark,WM ATAU pHash,85.06,0.0,0.24
+0.01,TrustMark,Fusion v1 (ambang lama),76.94,1.29,0.65
+0.01,TrustMark,Fusion v1 (ambang baru),78.94,2.71,0.71
+0.01,TrustMark,Calibrated Fusion v2,91.29,0.0,0.94
+0.01,TrustMark,v2 tanpa watermark,90.94,0.0,1.12
+0.01,TrustMark,v2 tanpa pHash,89.18,0.0,0.94
+0.01,TrustMark,v2 tanpa DINOv2 & CLIP,89.41,0.0,0.41
+0.01,DwtDctSvd,WM saja,25.18,0.0,0.0
+0.01,DwtDctSvd,DINOv2 saja,46.94,0.0,1.41
+0.01,DwtDctSvd,CLIP saja,39.65,0.0,1.12
+0.01,DwtDctSvd,pHash saja,81.65,0.0,0.24
+0.01,DwtDctSvd,WM ATAU pHash,95.65,0.0,0.24
+0.01,DwtDctSvd,Fusion v1 (ambang lama),88.35,4.47,1.24
+0.01,DwtDctSvd,Fusion v1 (ambang baru),88.0,4.24,0.76
+0.01,DwtDctSvd,Calibrated Fusion v2,97.76,0.0,1.41
+0.01,DwtDctSvd,v2 tanpa watermark,96.47,0.0,2.0
+0.01,DwtDctSvd,v2 tanpa pHash,96.71,0.0,1.24
+0.01,DwtDctSvd,v2 tanpa DINOv2 & CLIP,96.47,0.0,0.71
+0.01,RivaGAN,WM saja,22.47,0.0,0.0
+0.01,RivaGAN,DINOv2 saja,47.76,0.0,1.29
+0.01,RivaGAN,CLIP saja,38.24,0.0,1.47
+0.01,RivaGAN,pHash saja,81.18,0.24,0.18
+0.01,RivaGAN,WM ATAU pHash,93.06,0.0,0.18
+0.01,RivaGAN,Fusion v1 (ambang lama),87.06,4.82,1.41
+0.01,RivaGAN,Fusion v1 (ambang baru),87.06,5.06,0.88
+0.01,RivaGAN,Calibrated Fusion v2,96.47,0.0,1.24
+0.01,RivaGAN,v2 tanpa watermark,95.29,0.0,1.06
+0.01,RivaGAN,v2 tanpa pHash,95.06,0.0,0.94
+0.01,RivaGAN,v2 tanpa DINOv2 & CLIP,95.06,0.0,0.71
+0.01,WAM,WM saja,29.41,0.0,0.0
+0.01,WAM,DINOv2 saja,45.18,0.0,1.65
+0.01,WAM,CLIP saja,35.06,0.0,1.24
+0.01,WAM,pHash saja,80.12,0.12,0.18
+0.01,WAM,WM ATAU pHash,98.24,0.0,0.18
+0.01,WAM,Fusion v1 (ambang lama),89.53,3.65,1.12
+0.01,WAM,Fusion v1 (ambang baru),89.88,4.82,1.06
+0.01,WAM,Calibrated Fusion v2,99.88,0.0,0.88
+0.01,WAM,v2 tanpa watermark,98.47,0.0,1.0
+0.01,WAM,v2 tanpa pHash,98.82,0.0,1.06
+0.01,WAM,v2 tanpa DINOv2 & CLIP,98.59,0.0,0.65
+0.05,TrustMark,WM saja,8.12,0.0,0.0
+0.05,TrustMark,DINOv2 saja,55.76,0.35,4.71
+0.05,TrustMark,CLIP saja,57.41,0.24,4.41
+0.05,TrustMark,pHash saja,85.53,0.35,3.35
+0.05,TrustMark,WM ATAU pHash,87.18,0.35,3.35
+0.05,TrustMark,Fusion v1 (ambang lama),80.82,6.71,5.35
+0.05,TrustMark,Fusion v1 (ambang baru),81.06,8.47,4.88
+0.05,TrustMark,Calibrated Fusion v2,91.53,0.24,5.06
+0.05,TrustMark,v2 tanpa watermark,91.65,0.24,5.12
+0.05,TrustMark,v2 tanpa pHash,90.82,0.12,4.47
+0.05,TrustMark,v2 tanpa DINOv2 & CLIP,89.88,0.35,3.76
+0.05,DwtDctSvd,WM saja,25.18,0.0,0.0
+0.05,DwtDctSvd,DINOv2 saja,55.88,0.35,4.71
+0.05,DwtDctSvd,CLIP saja,54.71,0.12,4.47
+0.05,DwtDctSvd,pHash saja,85.76,0.59,3.18
+0.05,DwtDctSvd,WM ATAU pHash,96.24,0.0,3.18
+0.05,DwtDctSvd,Fusion v1 (ambang lama),88.82,7.29,5.35
+0.05,DwtDctSvd,Fusion v1 (ambang baru),88.82,8.12,4.94
+0.05,DwtDctSvd,Calibrated Fusion v2,97.76,0.59,4.47
+0.05,DwtDctSvd,v2 tanpa watermark,97.41,0.12,5.65
+0.05,DwtDctSvd,v2 tanpa pHash,97.29,0.35,4.82
+0.05,DwtDctSvd,v2 tanpa DINOv2 & CLIP,96.71,0.0,3.71
+0.05,RivaGAN,WM saja,22.47,0.0,0.0
+0.05,RivaGAN,DINOv2 saja,55.29,0.47,4.41
+0.05,RivaGAN,CLIP saja,54.82,0.24,4.24
+0.05,RivaGAN,pHash saja,85.65,0.82,3.41
+0.05,RivaGAN,WM ATAU pHash,94.71,0.35,3.41
+0.05,RivaGAN,Fusion v1 (ambang lama),87.41,7.06,5.29
+0.05,RivaGAN,Fusion v1 (ambang baru),87.41,7.76,4.29
+0.05,RivaGAN,Calibrated Fusion v2,96.59,0.71,4.82
+0.05,RivaGAN,v2 tanpa watermark,96.35,0.12,5.71
+0.05,RivaGAN,v2 tanpa pHash,96.12,0.0,3.82
+0.05,RivaGAN,v2 tanpa DINOv2 & CLIP,95.53,0.35,3.53
+0.05,WAM,WM saja,29.41,0.0,0.0
+0.05,WAM,DINOv2 saja,54.0,0.59,5.12
+0.05,WAM,CLIP saja,54.24,0.24,4.88
+0.05,WAM,pHash saja,85.41,0.35,3.47
+0.05,WAM,WM ATAU pHash,98.82,0.0,3.47
+0.05,WAM,Fusion v1 (ambang lama),90.47,6.82,5.88
+0.05,WAM,Fusion v1 (ambang baru),90.59,7.76,5.35
+0.05,WAM,Calibrated Fusion v2,99.88,0.0,4.0
+0.05,WAM,v2 tanpa watermark,99.53,0.0,4.94
+0.05,WAM,v2 tanpa pHash,99.53,0.0,4.18
+0.05,WAM,v2 tanpa DINOv2 & CLIP,98.82,0.0,4.18

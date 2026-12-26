@@ -1,0 +1,37 @@
+{
+ "pengaturan": {
+  "model": "Calibrated Fusion v2 dan semua pembanding dilatih ulang pada pembagian utama (seed 20261211) persis seperti notebook 06b, lalu dibekukan; hasil uji pembagian utama wajib sama dengan tabel_utama_v2.csv notebook 06b",
+  "ambang": "ambang FAR 1% dan 5% dari data kalibrasi pembagian utama (beku), tidak dihitung ulang dari data baru",
+  "kandidat_v2": "pencocok visual terpilih pada pembagian utama (beku)",
+  "galeri_uji": "200 foto terdaftar pembagian utama + 1,080 distraktor + 50 foto baru berstatus terdaftar = 1,330",
+  "registri": "200 payload lama + 50 payload baru = 250",
+  "kueri": "10,200 gambar edit dari 150 foto baru (07b); 50 foto terdaftar -> TAR dan MisID, 100 foto tidak terdaftar -> FAR",
+  "metode": [
+   "WM saja",
+   "DINOv2 saja",
+   "CLIP saja",
+   "pHash saja",
+   "WM ATAU pHash",
+   "Fusion v1 (ambang lama)",
+   "Fusion v1 (ambang baru)",
+   "Calibrated Fusion v2",
+   "v2 tanpa watermark",
+   "v2 tanpa pHash",
+   "v2 tanpa DINOv2 & CLIP"
+  ],
+  "statistik": "bootstrap 2000 kali per foto sumber (seed 20261220), CI 95%; McNemar eksak v2 vs pembanding (FAR 1%); selisih data baru - uji pembagian utama dengan bootstrap independen; Brier dan ECE 10 bin",
+  "far_target": [
+   0.01,
+   0.05
+  ]
+ },
+ "versi": {
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "scipy": "1.16.3",
+  "trustmark": "0.9.2",
+  "python": "3.13.18"
+ },
+ "dibuat": "2026-12-21_192942"
+}

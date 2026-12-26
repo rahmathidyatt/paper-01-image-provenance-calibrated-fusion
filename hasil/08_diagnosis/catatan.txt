@@ -1,0 +1,2 @@
+Notebook 08: diagnosis per watermark dan jenis edit untuk kueri foto terdaftar (uji pembagian utama 06b dan data baru 07d), FAR target 1%. Model, ambang, dan fitur sama dengan model beku notebook 06b/07d.
+diagnosis_per_jenis_edit.csv: payload benar, ketepatan kandidat pHash/DINOv2/CLIP pada kueri tanpa payload, TAR v2 dan Fusion v1, serta pemilahan kueri yang benar di Fusion v1 tetapi gagal di v2.

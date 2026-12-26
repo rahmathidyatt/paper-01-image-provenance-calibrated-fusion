@@ -1,0 +1,9 @@
+far_target,watermark,brier,ece
+0.01,TrustMark,0.0343,0.0083
+0.01,DwtDctSvd,0.0289,0.0095
+0.01,RivaGAN,0.0284,0.0122
+0.01,WAM,0.0304,0.0126
+0.05,TrustMark,0.0343,0.0083
+0.05,DwtDctSvd,0.0289,0.0095
+0.05,RivaGAN,0.0284,0.0122
+0.05,WAM,0.0304,0.0126

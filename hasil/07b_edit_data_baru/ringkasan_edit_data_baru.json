@@ -1,0 +1,85 @@
+{
+ "jumlah_foto": 150,
+ "jumlah_edit": 10200,
+ "registrasi_cocok": "584/600",
+ "payload_cocok": {
+  "ganti_objek": {
+   "DwtDctSvd": 0.9267,
+   "RivaGAN": 0.78,
+   "TrustMark": 0.2511,
+   "WAM": 0.9889
+  },
+  "hapus_objek": {
+   "DwtDctSvd": 0.94,
+   "RivaGAN": 0.8067,
+   "TrustMark": 0.2333,
+   "WAM": 0.9733
+  },
+  "kontrol_isi_nol": {
+   "DwtDctSvd": 0.56,
+   "RivaGAN": 0.7667,
+   "TrustMark": 0.3133,
+   "WAM": 0.9667
+  },
+  "regenerasi_0.1": {
+   "DwtDctSvd": 0.0022,
+   "RivaGAN": 0.0,
+   "TrustMark": 0.0,
+   "WAM": 0.0133
+  },
+  "regenerasi_0.2": {
+   "DwtDctSvd": 0.0,
+   "RivaGAN": 0.0,
+   "TrustMark": 0.0,
+   "WAM": 0.0044
+  },
+  "regenerasi_0.3": {
+   "DwtDctSvd": 0.0,
+   "RivaGAN": 0.0,
+   "TrustMark": 0.0,
+   "WAM": 0.0
+  },
+  "regenerasi_0.5": {
+   "DwtDctSvd": 0.0,
+   "RivaGAN": 0.0,
+   "TrustMark": 0.0,
+   "WAM": 0.0
+  }
+ },
+ "sesi": [
+  "2026-12-20_141610",
+  "2026-12-20_161203",
+  "2026-12-20_181459"
+ ],
+ "manifest_sha256": "bc62c94d14b98fc42bae8b7a5943a1ce3fb8f1e69a0465a8cf8d073740490218",
+ "pemeriksaan": {
+  "foto unik": [
+   150,
+   150
+  ],
+  "baris hasil edit": [
+   10200,
+   10200
+  ],
+  "baris registrasi": [
+   600,
+   600
+  ],
+  "duplikat (foto, watermark, edit, seed)": [
+   0,
+   0
+  ],
+  "duplikat nama berkas": [
+   0,
+   0
+  ],
+  "folder foto": [
+   150,
+   150
+  ],
+  "berkas per folder = 74": [
+   150,
+   150
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+Eksperimen utama (03_EKSPERIMEN_UTAMA.ipynb), 300 foto x 4 watermark x 17 edit = 20.400 gambar edit.
+
+Satu folder per foto: Fxxx_<kategori>/ (74 berkas)
+  Fxxx_00a_ringkasan.jpg  = lembar ringkasan (baris = edit, kolom = W1..W4, YA/tidak = payload terbaca, angka = akurasi bit)
+  Fxxx_00b_asli.png       = foto sumber 512 px
+  Fxxx_00c_Wn-<metode>.png = versi ber-watermark
+  Fxxx_E<k>_<edit>[_s<seed>]_Wn-<metode>.jpg = hasil edit (JPEG 95)
+Kode edit: E1 hapus-objek (LaMa), E2 ganti-objek-<pengganti> (SD Inpainting), E3-E6 regenerasi 0.1/0.2/0.3/0.5 (Img2Img), E7 kontrol-isi-nol (tanpa AI). Kode watermark: W1 TrustMark, W2 DwtDctSvd, W3 RivaGAN, W4 WAM.
+_tabel/ = tabel per foto + penanda selesai. hasil_edit.csv dan registrasi_watermark.csv = gabungan 300 foto.
+Protokol, versi pustaka per sesi, dan progres per foto: 00 PROTOKOL/RUN_EKSPERIMEN_UTAMA/.

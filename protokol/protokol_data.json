@@ -1,0 +1,26 @@
+{
+ "seed": 20261207,
+ "dataset": "MS-COCO 2017 (train2017 + val2017), foto diunduh satu per satu dari images.cocodataset.org",
+ "lisensi_coco_diizinkan": [
+  "Attribution License",
+  "No known copyright restrictions",
+  "United States Government Work"
+ ],
+ "lisensi_wikimedia_diizinkan": "CC0, Public domain, CC BY (semua versi) tanpa SA/NC/ND",
+ "n_sumber": 300,
+ "n_distraktor_coco": 1000,
+ "sisi_pendek_min_px": 400,
+ "luas_objek_utama_min": 0.05,
+ "luas_objek_utama_maks": 0.4,
+ "dominansi_maks": 0.5,
+ "kategori_dikecualikan": [
+  "person"
+ ],
+ "aturan_orang": "Gambar dikecualikan jika memuat anotasi 'person' apa pun (crowd maupun bukan).",
+ "aturan_tanpa_anotasi": "Gambar tanpa anotasi dikecualikan.",
+ "aturan_urutan_sumber": "Round-robin per kategori: urutan kategori dan kandidat diacak dengan seed; satu foto per kategori per putaran.",
+ "aturan_distraktor_coco": "Diambil acak (seed) dari gambar yang lolos aturan lisensi, orang, tanpa anotasi, dan sisi pendek, dan bukan foto sumber.",
+ "aturan_gagal_unduh": "Jika satu foto gagal diunduh atau rusak, dilewati dan diganti kandidat berikutnya pada urutan yang sama; dicatat.",
+ "wikimedia_sumber": "/content/drive/MyDrive/PROJECT/commons_2k",
+ "wikimedia_peran": "Distraktor domain berbeda (DISTRAKTOR_WIKIMEDIA)."
+}

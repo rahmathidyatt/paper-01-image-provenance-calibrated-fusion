@@ -1,0 +1,2 @@
+Notebook 07c: fitur DINOv2/CLIP (seluruh gambar, sama dengan notebook 06), pHash dan bit watermark (sama dengan notebook 04) untuk 150 foto baru.
+_fitur/galeri_baru.npz = 150 foto sumber baru (kolom status). _fitur/Nxxx.npz = 68 kueri per foto.

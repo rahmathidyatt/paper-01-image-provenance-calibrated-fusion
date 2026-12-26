@@ -1,0 +1,17 @@
+{
+ "pengaturan": {
+  "model_beku": "Calibrated Fusion v2 + ambang FAR 1% dan 5% dari pembagian utama (seed 20261211), galeri lengkap",
+  "ukuran_distraktor": [
+   0,
+   270,
+   540,
+   810,
+   1080
+  ],
+  "ulang_per_ukuran": 5,
+  "seed_subset": 20261314,
+  "ekstrapolasi": "per kueri pHash: laju impostor f_q dari galeri nyata; FAR(N)=rata-rata[1-(1-f_q)^N], retensi identitas(N)=rata-rata[(1-g_q)^N], g_q = proporsi distraktor yang skornya >= skor foto asli; asumsi: foto galeri tambahan bersebaran sama dan saling bebas",
+  "uji_waktu": "pencarian brute-force CPU numpy, 200 kueri, vektor acak ternormalisasi (DINOv2 768-d, CLIP 512-d) dan hash 64 bit acak"
+ },
+ "dibuat": "2026-12-13_074619"
+}

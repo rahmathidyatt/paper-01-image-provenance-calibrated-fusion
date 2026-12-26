@@ -1,0 +1,74 @@
+{
+ "pengaturan": {
+  "v2": {
+   "dibuat_setelah_hasil_v1": true,
+   "pembagian_utama": "seed 20261211 (sama dengan notebook 04)",
+   "pembagian_ulang_baru": "seed 20261313+1..20261313+10 (tidak tumpang tindih dengan seed notebook 04: 20261212..20261221)",
+   "kandidat_v2": "payload cocok persis -> pemilik payload; selain itu top-1 pencocok visual (dino/clip/phash) yang rank-1-nya tertinggi pada kueri kalibrasi-terdaftar di pembagian tersebut",
+   "fitur_v2": [
+    "dino_top1",
+    "dino_margin",
+    "clip_top1",
+    "clip_margin",
+    "phash_top1",
+    "phash_margin",
+    "dino_kand",
+    "clip_kand",
+    "phash_kand",
+    "wm_kecocokan_bit",
+    "wm_persis",
+    "setuju_dino_phash",
+    "setuju_clip_phash",
+    "setuju_dino_clip",
+    "setuju_wm_kand"
+   ],
+   "model": "StandardScaler + LogisticRegression(C=1.0), per metode watermark",
+   "data_kalibrasi": "kueri kalibrasi-terdaftar (diketahui) + kalibrasi-tidak-terdaftar (tidak dikenal) + simulasi tidak terdaftar: foto kalibrasi-terdaftar dibagi 5 kelompok, tiap kelompok dikeluarkan dari galeri dan registri lalu kuerinya diberi label tidak dikenal",
+   "ambang": "probabilitas out-of-fold (GroupKFold 5 per foto sumber) pada semua kueri tidak dikenal kalibrasi; tau = nilai ke-(k+1) terbesar, k = floor(FAR_target x n); pembanding visual memakai data tidak dikenal yang sama",
+   "metode": [
+    "WM saja",
+    "DINOv2 saja",
+    "CLIP saja",
+    "pHash saja",
+    "WM ATAU pHash",
+    "Fusion v1 (ambang lama)",
+    "Fusion v1 (ambang baru)",
+    "Calibrated Fusion v2"
+   ],
+   "ablasi_v2": [
+    "v2 tanpa watermark",
+    "v2 tanpa pHash",
+    "v2 tanpa DINOv2 & CLIP"
+   ],
+   "kalibrasi": "Brier, ECE 10 bin, diagram reliabilitas; v2 (logistik) vs v2 + isotonik (out-of-fold) vs skor gabungan tanpa kalibrasi",
+   "far_target": [
+    0.01,
+    0.05
+   ],
+   "fitur_visual": "DINOv2 dan CLIP dari notebook 06 (seluruh gambar, padding persegi, 224x224); pHash dan decode watermark dari notebook 04"
+  },
+  "skalabilitas": {
+   "model_beku": "Calibrated Fusion v2 + ambang FAR 1% dan 5% dari pembagian utama (seed 20261211), galeri lengkap",
+   "ukuran_distraktor": [
+    0,
+    270,
+    540,
+    810,
+    1080
+   ],
+   "ulang_per_ukuran": 5,
+   "seed_subset": 20261314,
+   "ekstrapolasi": "per kueri pHash: laju impostor f_q dari galeri nyata; FAR(N)=rata-rata[1-(1-f_q)^N], retensi identitas(N)=rata-rata[(1-g_q)^N], g_q = proporsi distraktor yang skornya >= skor foto asli; asumsi: foto galeri tambahan bersebaran sama dan saling bebas",
+   "uji_waktu": "pencarian brute-force CPU numpy, 200 kueri, vektor acak ternormalisasi (DINOv2 768-d, CLIP 512-d) dan hash 64 bit acak"
+  }
+ },
+ "versi": {
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "scipy": "1.16.3",
+  "trustmark": "0.9.2",
+  "python": "3.13.18"
+ },
+ "dibuat": "2026-12-20_134545"
+}

@@ -1,0 +1,78 @@
+{
+ "pengaturan": {
+  "n_sumber": 150,
+  "batch_per_sesi": 50,
+  "urutan_proses": "kolom 'urutan' di manifest_sumber_baru.csv, N001..N150",
+  "ukuran_kerja": "sisi terpanjang 512 px, rasio dipertahankan, dibulatkan ke kelipatan 8 (Lanczos)",
+  "watermark": {
+   "TrustMark": "model Q, BCH_5, mode biner, 61 bit = 61 bit pertama SHA-256 berkas asli; bitacc = 100 bit mentah vs codeword BCH",
+   "DwtDctSvd": "invisible-watermark, 32 bit = 32 bit pertama SHA-256",
+   "RivaGAN": "invisible-watermark (ONNX, GPU bila tersedia), 32 bit = 32 bit pertama SHA-256",
+   "WAM": "Watermark Anything, wam_mit.pth (MIT), scaling_w 2.0, 32 bit"
+  },
+  "mask": "mask objek utama COCO, diperbesar 15 px (dilasi biner), dipakai untuk hapus_objek, ganti_objek, dan kontrol",
+  "edit": {
+   "hapus_objek": {
+    "editor": "LaMa (simple-lama-inpainting 0.1.2, big-lama)",
+    "prompt": null,
+    "seed": null,
+    "tempel_balik": "piksel di luar mask diambil dari gambar ber-watermark"
+   },
+   "ganti_objek": {
+    "editor": "stable-diffusion-v1-5/stable-diffusion-inpainting",
+    "prompt": "a {pengganti}, realistic photo",
+    "negative_prompt": null,
+    "langkah": 30,
+    "guidance_scale": 7.5,
+    "seed": [
+     0,
+     1,
+     2
+    ],
+    "tempel_balik": "piksel di luar mask diambil dari gambar ber-watermark"
+   },
+   "regenerasi": {
+    "editor": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "prompt": "",
+    "kekuatan": [
+     0.1,
+     0.2,
+     0.3,
+     0.5
+    ],
+    "langkah_dasar": 30,
+    "guidance_scale": 1.0,
+    "seed": [
+     0,
+     1,
+     2
+    ]
+   },
+   "kontrol_isi_nol": {
+    "editor": "tanpa AI",
+    "operasi": "piksel di dalam mask diisi 0 (hitam)"
+   }
+  },
+  "pengganti": "satu kategori COCO lain dari supercategory yang sama (selain person; jika kosong: semua kategori selain person), dipilih acak dengan seed teks '<source_id>|ganti_objek'; sama untuk ketiga seed dan keempat watermark",
+  "ukuran_perubahan": "SSIM dan LPIPS-alex antara hasil edit dan gambar ber-watermark (sebelum edit)",
+  "penanda_orang": "Faster R-CNN ResNet50-FPN v2 (torchvision, COCO); skor person maksimum dicatat (foto asli dan hasil edit); dicatat saja, tidak ada gambar yang dibuang",
+  "simpan_hasil_edit": "JPEG kualitas 95; watermark di-decode dari keluaran editor (memori) dan dari berkas JPEG",
+  "lanjut_otomatis": "foto selesai = _tabel/Nxxx_selesai.json + 74 berkas sesuai daftar; foto tidak lengkap dihapus lalu diulang"
+ },
+ "manifest_sha256": "bc62c94d14b98fc42bae8b7a5943a1ce3fb8f1e69a0465a8cf8d073740490218",
+ "versi_sesi_pertama": {
+  "torch": "2.14.1+cu130",
+  "diffusers": "0.43.0",
+  "transformers": "5.24.0",
+  "trustmark": "0.9.2",
+  "invisible-watermark": "0.2.0",
+  "onnxruntime-gpu": "1.32.0",
+  "simple-lama-inpainting": "0.1.2",
+  "lpips": "0.1.4",
+  "accelerate": "1.16.0",
+  "wam_commit": "2c08af04d037d5667c02f6ddebbda9ff04581c3e",
+  "gpu": "Tesla T4"
+ },
+ "perbedaan_versi_vs_nb03": {},
+ "dibuat": "2026-12-20 14:16"
+}

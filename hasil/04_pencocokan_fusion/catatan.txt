@@ -1,0 +1,7 @@
+Notebook 04: pencocokan visual (DINOv2, CLIP, pHash) + decode ulang watermark + Calibrated Fusion + uji open-set.
+pembagian_sumber.csv = grup setiap foto sumber pada pembagian utama.
+tabel_utama_split_utama.csv = TAR/MisID/FAR uji per metode dan watermark (FAR target 1% dan 5%).
+statistik_bootstrap_mcnemar.csv = CI 95% bootstrap per foto sumber + McNemar (Calibrated Fusion vs metode lain).
+pembagian_ulang.csv = hasil 10 pembagian acak ulang. rank1_tertutup.csv = akurasi rank-1 galeri lengkap.
+skor_per_kueri_split_utama.csv = skor dan keputusan setiap kueri. _fitur/ = fitur per foto + galeri.npz.
+Protokol: 00 PROTOKOL/RUN_PENCOCOKAN_FUSION/.

@@ -1,0 +1,5 @@
+Notebook 05: skalabilitas (model v2 beku dari pembagian utama) + diagram reliabilitas dengan jumlah sampel.
+kurva_ukuran_galeri.csv: TAR/FAR/MisID uji pada galeri 200 sumber terdaftar + 0..1.080 distraktor.
+ekstrapolasi_phash.csv: PERKIRAAN statistik FAR & retensi identitas pHash untuk galeri 10 rb-1 jt (bukan uji langsung).
+waktu_pencarian.csv: waktu brute-force per kueri dengan vektor acak (biaya komputasi saja).
+diagram_reliabilitas_v2_dengan_n.png + reliabilitas_per_bin.csv.

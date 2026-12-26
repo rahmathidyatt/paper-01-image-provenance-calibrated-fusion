@@ -1,0 +1,33 @@
+{
+ "pengaturan": {
+  "tujuan": "fitur DINOv2 dan CLIP dari seluruh gambar (tanpa potongan tengah), sama dengan cakupan pHash",
+  "cara": "gambar dipadding di tengah menjadi persegi (sisi = sisi terpanjang) dengan warna rata-rata normalisasi model, lalu di-resize ke 224x224 (bicubic); prosesor dipanggil dengan do_resize=False dan do_center_crop=False",
+  "warna_padding": {
+   "dino": [
+    124,
+    116,
+    104
+   ],
+   "clip": [
+    123,
+    117,
+    104
+   ]
+  },
+  "model": {
+   "DINOv2": "facebook/dinov2-base, pooler_output (CLS), float16, L2",
+   "CLIP": "openai/clip-vit-base-patch32, get_image_features, float16, L2"
+  },
+  "galeri": "1,380 gambar yang sama dan urutan id yang sama dengan galeri.npz notebook 04",
+  "kueri": "20,400 gambar edit yang sama dan urutan berkas yang sama dengan berkas Fxxx.npz notebook 04",
+  "tidak_diulang": "pHash dan decode watermark (tetap dari notebook 04)"
+ },
+ "versi_sesi_pertama": {
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.0",
+  "numpy": "2.4.6",
+  "gpu": "Tesla T4",
+  "python": "3.13.18"
+ },
+ "dibuat": "2026-12-20 11:37"
+}

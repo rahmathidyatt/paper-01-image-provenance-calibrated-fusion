@@ -1,0 +1,6 @@
+ukuran_galeri,pHash_ms_per_kueri,pHash_memori_MB,DINOv2_ms_per_kueri,DINOv2_memori_MB,CLIP_ms_per_kueri,CLIP_memori_MB,keterangan
+1380,0.004,0.0,0.207,4.0,0.129,2.7,
+10000,0.018,0.1,1.848,29.3,1.248,19.5,
+100000,0.244,0.8,30.538,293.0,31.805,195.3,
+200000,0.821,1.5,50.087,585.9,39.703,390.6,
+1000000,1.559,7.6,250.4,2929.7,198.5,1953.1,DINOv2/CLIP 1 jt = perkiraan linear dari 200 rb (tidak diukur langsung)

@@ -1,0 +1,5 @@
+Notebook 04b: Calibrated Fusion v2 (dirancang setelah hasil v1), ablasi, kalibrasi, ambang validasi silang. CPU saja.
+tabel_utama_v2.csv: TAR/FAR/MisID uji pembagian utama (seed 20261211). tar_per_jenis_edit_v2.csv: per jenis edit.
+kalibrasi_v2.csv + diagram_reliabilitas.png: Brier/ECE v2, v2+isotonik, tanpa kalibrasi.
+statistik_bootstrap_mcnemar_v2.csv: CI 95% per foto sumber + McNemar (v2 vs metode lain, FAR 1%).
+pembagian_ulang_baru_v2.csv: 10 pembagian baru (seed 20261314..20261323).

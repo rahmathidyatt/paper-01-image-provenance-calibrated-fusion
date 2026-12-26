@@ -1,0 +1,5 @@
+Notebook 07d: uji Calibrated Fusion v2 dan pembanding dengan model dan ambang beku (pembagian utama notebook 06b) pada 150 foto baru (50 terdaftar, 100 tidak terdaftar). CPU saja.
+Galeri uji 1,330 (200 lama terdaftar + 1,080 distraktor + 50 baru terdaftar), registri 250 payload.
+tabel_utama_data_baru.csv: TAR/FAR/MisID. per_jenis_edit_data_baru.csv: TAR dan FAR per jenis edit.
+statistik_bootstrap_mcnemar_data_baru.csv: CI 95% per foto sumber, McNemar v2 vs pembanding, selisih dengan uji 06b.
+rank1_tertutup_data_baru.csv: rank-1 kueri foto baru terdaftar. kalibrasi_data_baru.csv + diagram: Brier/ECE v2.
